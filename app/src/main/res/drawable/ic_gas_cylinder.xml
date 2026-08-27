@@ -1,0 +1,87 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#FF6600"
+        android:pathData="M54,4 C26.4,4 4,26.4 4,54 C4,81.6 26.4,104 54,104 C81.6,104 104,81.6 104,54 C104,26.4 81.6,4 54,4 Z"/>
+
+    <!-- Gas Cylinder Body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35,28 C35,24 73,24 73,28 L73,80 C73,84 35,84 35,80 Z"/>
+
+    <!-- Cylinder Top (reduced height) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,18 L66,18 C68,18 70,20 70,22 L70,28 L38,28 L38,22 C38,20 40,18 42,18 Z"/>
+
+    <!-- Valve (moved down) -->
+    <path
+        android:fillColor="#D0D0D0"
+        android:pathData="M50,12 L58,12 C59,12 60,13 60,14 L60,18 L48,18 L48,14 C48,13 49,12 50,12 Z"/>
+
+    <!-- Valve Knob -->
+    <path
+        android:fillColor="#B0B0B0"
+        android:pathData="M52,10 L56,10 C57,10 57,12 56,12 L52,12 C51,12 51,10 52,10 Z"/>
+
+    <!-- Highlight/Shine -->
+    <path
+        android:fillColor="#33FFFFFF"
+        android:pathData="M40,32 L45,32 L45,76 L40,76 Z"/>
+
+    <!-- Decorative Ring -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#D0D0D0"
+        android:strokeWidth="1.5"
+        android:pathData="M38,24 L70,24"/>
+
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#D0D0D0"
+        android:strokeWidth="1.5"
+        android:pathData="M38,26 L70,26"/>
+
+    <!-- "GAS" Text Background -->
+    <path
+        android:fillColor="#FF6600"
+        android:pathData="M45,48 L63,48 C65,48 66,49 66,51 L66,56 C66,58 65,59 63,59 L45,59 C43,59 42,58 42,56 L42,51 C42,49 43,48 45,48 Z"/>
+
+    <!-- "G" Letter -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M46,50 L48,50 L48,57 L46,57 Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M46,53 L48,53 L48,54 L46,54 Z"/>
+
+    <!-- "A" Letter -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,50 L52,50 L52,57 L50,57 Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M52,50 L54,50 L54,57 L52,57 Z"/>
+
+    <!-- "S" Letter -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M56,50 L60,50 L60,52 L56,52 Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M56,54 L60,54 L60,56 L56,56 Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M56,57 L60,57 L60,59 L56,59 Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M56,50 L58,50 L58,59 L56,59 Z"/>
+
+</vector>
+
+

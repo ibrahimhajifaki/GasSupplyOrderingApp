@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:usesCleartextTraffic="true"
+        android:theme="@style/Theme.GasOrdering">
+
+        <!-- Google Maps API Key -->
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyCZYSD-FLLO-Hce05Se03B76EbUn9BbqX8"/>
+
+        <!-- Auth Activities -->
+        <activity android:name=".auth.LoginActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity android:name=".auth.RegisterActivity"/>
+        <activity android:name=".auth.MapPickerActivity"/>
+        <activity android:name=".auth.ChangePasswordActivity"/>
+
+        <!-- Admin Activities -->
+        <activity android:name=".admin.AdminDashboardActivity"/>
+        <activity android:name=".admin.ManageCompaniesActivity"/>
+        <activity android:name=".admin.AddEditCompanyActivity"/>
+        <!-- REMOVED: ManageCylinderSizesActivity from admin -->
+        <activity android:name=".admin.ManageOwnersActivity"/>
+        <activity android:name=".admin.AssignOwnerActivity"/>
+        <activity android:name=".admin.AdminMapActivity"/>
+
+        <!-- Owner Activities -->
+        <activity android:name=".owner.OwnerDashboardActivity"/>
+        <activity android:name=".owner.AgentApplicationsActivity"/>
+        <activity android:name=".owner.OwnerOrdersActivity"/>
+        <activity android:name=".owner.OwnerMapActivity"/>
+        <activity android:name=".owner.AgentLocationActivity"/>
+        <activity android:name=".owner.OwnerInventoryActivity"/>
+        <!-- MOVED from admin to owner -->
+        <activity android:name=".owner.ManageCylinderSizesActivity"/>
+        <activity android:name=".owner.AddEditCylinderSizeActivity"/>
+
+        <!-- Agent Activities -->
+        <activity android:name=".agent.AgentDashboardActivity"/>
+        <activity android:name=".agent.MyCompaniesActivity"/>
+        <activity android:name=".agent.ApplyCompanyActivity"/>
+        <activity android:name=".agent.PlaceOrderActivity"/>
+        <activity android:name=".agent.OrderHistoryActivity"/>
+        <activity android:name=".agent.AgentMapActivity"/>
+
+    </application>
+</manifest>
+
+
+
+
+

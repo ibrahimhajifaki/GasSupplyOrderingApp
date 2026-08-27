@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "314734039186",
+    "project_id": "gasproject-91054",
+    "storage_bucket": "gasproject-91054.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:314734039186:android:c198a1d768c68f62a7164b",
+        "android_client_info": {
+          "package_name": "com.example.gasordering"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDIEmTR6PZOFfK-1Fs3wc8C9kT8IIEbiCo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
